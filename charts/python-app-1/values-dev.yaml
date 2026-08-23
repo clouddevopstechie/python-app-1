@@ -1,13 +1,10 @@
 replicaCount: 1
-
 image:
   repository: vivekbangare01/python-app-1
   pullPolicy: IfNotPresent
   # Overrides the image tag whose default is the chart appVersion.
-  tag: "python-app-1-dev-latest"
-
+  tag: "610d34"
 resources:
   requests:
     cpu: 50m
     memory: 50Mi
-
