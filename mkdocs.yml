@@ -1,0 +1,10 @@
+site_name: 'python-app-1'
+site_description: 'Main documentation site for the python-app-1 project.'
+repo_url: https://github.com/vivekbangare/python-app-1
+edit_uri: edit/main/docs
+
+plugins:
+  - techdocs-core
+nav:
+  - Overview: 
+      - Getting started: 'docs/index.md'
